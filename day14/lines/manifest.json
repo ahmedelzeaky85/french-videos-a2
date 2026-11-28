@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 14,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day14-line001.mp3",
+   "sentence_id": "fr-a2-day14-s01",
+   "fr": "Si tu veux, on sort ce soir.",
+   "ar": "لو عايز نخرج الليلة",
+   "bytes": 16128
+  },
+  {
+   "line": 2,
+   "file": "day14-line002.mp3",
+   "sentence_id": "fr-a2-day14-s02",
+   "fr": "S'il pleut, je reste à la maison.",
+   "ar": "لو مطرت هقعد في البيت",
+   "bytes": 17472
+  },
+  {
+   "line": 3,
+   "file": "day14-line003.mp3",
+   "sentence_id": "fr-a2-day14-s03",
+   "fr": "Si tu es fatigué, repose-toi.",
+   "ar": "لو تعبان ارتاح",
+   "bytes": 20544
+  },
+  {
+   "line": 4,
+   "file": "day14-line004.mp3",
+   "sentence_id": "fr-a2-day14-s04",
+   "fr": "Si j'ai le temps, je t'appellerai.",
+   "ar": "لو معايا وقت هكلمك",
+   "bytes": 17088
+  },
+  {
+   "line": 5,
+   "file": "day14-line005.mp3",
+   "sentence_id": "fr-a2-day14-s05",
+   "fr": "Si elle vient, nous serons contents.",
+   "ar": "لو جت هنفرح",
+   "bytes": 18624
+  },
+  {
+   "line": 6,
+   "file": "day14-line006.mp3",
+   "sentence_id": "fr-a2-day14-s06",
+   "fr": "Si tu étudies, tu réussiras.",
+   "ar": "لو ذاكرت هتنجح",
+   "bytes": 20544
+  },
+  {
+   "line": 7,
+   "file": "day14-line007.mp3",
+   "sentence_id": "fr-a2-day14-s07",
+   "fr": "Si vous avez faim, mangez !",
+   "ar": "لو جعانين كلوا!",
+   "bytes": 16704
+  },
+  {
+   "line": 8,
+   "file": "day14-line008.mp3",
+   "sentence_id": "fr-a2-day14-s08",
+   "fr": "Si je pouvais, j'achèterais cette voiture.",
+   "ar": "لو أقدر كنت اشتريت العربية دي",
+   "bytes": 23232
+  },
+  {
+   "line": 9,
+   "file": "day14-line009.mp3",
+   "sentence_id": "fr-a2-day14-s09",
+   "fr": "Si on prenait un café ?",
+   "ar": "إيه رأيك ناخد قهوة؟",
+   "bytes": 13248
+  },
+  {
+   "line": 10,
+   "file": "day14-line010.mp3",
+   "sentence_id": "fr-a2-day14-s10",
+   "fr": "Si j'étais riche, je voyagerais.",
+   "ar": "لو كنت غني كنت سافرت",
+   "bytes": 21504
+  }
+ ]
+}
