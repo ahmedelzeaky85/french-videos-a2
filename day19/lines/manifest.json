@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "fr-a2-day19-s01",
+   "fr": "J'ai réservé une chambre au nom d'Ahmed.",
+   "ar": "حجزت أوضة باسم أحمد",
+   "bytes": 19008
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "fr-a2-day19-s02",
+   "fr": "Une chambre simple ou double ?",
+   "ar": "أوضة فردي ولا مزدوج؟",
+   "bytes": 18624
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "fr-a2-day19-s03",
+   "fr": "Le petit déjeuner est compris ?",
+   "ar": "الفطار مشمول؟",
+   "bytes": 13248
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "fr-a2-day19-s04",
+   "fr": "Quel est le code du wifi ?",
+   "ar": "إيه كلمة سر الواي فاي؟",
+   "bytes": 15552
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "fr-a2-day19-s05",
+   "fr": "La chambre est au troisième étage.",
+   "ar": "الأوضة في الدور التالت",
+   "bytes": 20544
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "fr-a2-day19-s06",
+   "fr": "Il n'y a pas d'eau chaude.",
+   "ar": "مفيش مية سخنة",
+   "bytes": 12864
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "fr-a2-day19-s07",
+   "fr": "Pouvez-vous réveiller à sept heures ?",
+   "ar": "ممكن توقظوني الساعة سبعة؟",
+   "bytes": 17088
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "fr-a2-day19-s08",
+   "fr": "Je voudrais prolonger mon séjour.",
+   "ar": "عايز أمدد إقامتي",
+   "bytes": 20544
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "fr-a2-day19-s09",
+   "fr": "À quelle heure faut-il libérer la chambre ?",
+   "ar": "الأوضة لازم تتسلم الساعة كام؟",
+   "bytes": 18048
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "fr-a2-day19-s10",
+   "fr": "Je peux payer par carte ?",
+   "ar": "أقدر أدفع بالكارت؟",
+   "bytes": 12288
+  }
+ ]
+}
