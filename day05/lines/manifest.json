@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "fr-a2-day05-s01",
+   "fr": "Paris est plus grand que Lyon.",
+   "ar": "باريس أكبر من ليون",
+   "bytes": 16704
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "fr-a2-day05-s02",
+   "fr": "Mon frère est moins fort que moi.",
+   "ar": "أخويا أضعف مني",
+   "bytes": 17664
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "fr-a2-day05-s03",
+   "fr": "Elle est aussi gentille que sa mère.",
+   "ar": "هي طيبة زي أمها",
+   "bytes": 16704
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "fr-a2-day05-s04",
+   "fr": "Ce film est meilleur que le livre.",
+   "ar": "الفيلم ده أحسن من الكتاب",
+   "bytes": 18048
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "fr-a2-day05-s05",
+   "fr": "Le train est plus rapide que le bus.",
+   "ar": "القطر أسرع من الأتوبيس",
+   "bytes": 19008
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "fr-a2-day05-s06",
+   "fr": "Je cours plus vite qu'avant.",
+   "ar": "بجري أسرع من الأول",
+   "bytes": 12672
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "fr-a2-day05-s07",
+   "fr": "Il parle moins fort que toi.",
+   "ar": "بيتكلم أوطى منك",
+   "bytes": 16704
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "fr-a2-day05-s08",
+   "fr": "Aujourd'hui, il fait plus chaud qu'hier.",
+   "ar": "النهارده أحر من امبارح",
+   "bytes": 24192
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "fr-a2-day05-s09",
+   "fr": "Ma maison est plus petite que la tienne.",
+   "ar": "بيتي أصغر من بيتك",
+   "bytes": 20352
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "fr-a2-day05-s10",
+   "fr": "Je mange autant que toi.",
+   "ar": "باكل زيك بالظبط",
+   "bytes": 16128
+  }
+ ]
+}
