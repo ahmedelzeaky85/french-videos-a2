@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "fr-a2-day02-s01",
+   "fr": "Je suis allé au marché.",
+   "ar": "رحت السوق",
+   "bytes": 13824
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "fr-a2-day02-s02",
+   "fr": "Elle est partie tôt.",
+   "ar": "مشيت بدري",
+   "bytes": 11904
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "fr-a2-day02-s03",
+   "fr": "Nous sommes arrivés hier.",
+   "ar": "وصلنا امبارح",
+   "bytes": 14592
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "fr-a2-day02-s04",
+   "fr": "Ils sont rentrés tard.",
+   "ar": "رجعوا متأخر",
+   "bytes": 13248
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "fr-a2-day02-s05",
+   "fr": "Tu es venu à pied ?",
+   "ar": "جيت ماشي؟",
+   "bytes": 9792
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "fr-a2-day02-s06",
+   "fr": "Elle est née en deux mille.",
+   "ar": "اتولدت سنة ألفين",
+   "bytes": 14592
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "fr-a2-day02-s07",
+   "fr": "Je suis resté à la maison.",
+   "ar": "فضلت في البيت",
+   "bytes": 15552
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "fr-a2-day02-s08",
+   "fr": "Nous sommes montés au deuxième étage.",
+   "ar": "طلعنا الدور التاني",
+   "bytes": 21312
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "fr-a2-day02-s09",
+   "fr": "Il est tombé dans la rue.",
+   "ar": "وقع في الشارع",
+   "bytes": 13824
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "fr-a2-day02-s10",
+   "fr": "Je ne suis jamais allé en France.",
+   "ar": "عمري ما رحت فرنسا",
+   "bytes": 19392
+  }
+ ]
+}
