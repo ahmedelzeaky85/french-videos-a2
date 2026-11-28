@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "fr-a2-day23-s01",
+   "fr": "J'habite dans un appartement au quatrième étage.",
+   "ar": "ساكن في شقة في الدور الرابع",
+   "bytes": 25344
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "fr-a2-day23-s02",
+   "fr": "Il y a trois chambres et un salon.",
+   "ar": "في تلات أوض وصالة",
+   "bytes": 18624
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "fr-a2-day23-s03",
+   "fr": "La cuisine est petite mais pratique.",
+   "ar": "المطبخ صغير بس عملي",
+   "bytes": 24192
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "fr-a2-day23-s04",
+   "fr": "Le loyer est de cinq cents euros.",
+   "ar": "الإيجار خمسميت يورو",
+   "bytes": 17472
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "fr-a2-day23-s05",
+   "fr": "Nous cherchons une maison avec un jardin.",
+   "ar": "بندور على بيت فيه جنينة",
+   "bytes": 18624
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "fr-a2-day23-s06",
+   "fr": "Mon voisin fait trop de bruit.",
+   "ar": "جاري بيعمل دوشة كتير",
+   "bytes": 17088
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "fr-a2-day23-s07",
+   "fr": "Le chauffage ne marche pas.",
+   "ar": "التدفئة بايظة",
+   "bytes": 13824
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "fr-a2-day23-s08",
+   "fr": "J'ai déménagé le mois dernier.",
+   "ar": "انتقلت الشهر اللي فات",
+   "bytes": 16704
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "fr-a2-day23-s09",
+   "fr": "Où est la salle de bains ?",
+   "ar": "فين الحمام؟",
+   "bytes": 13248
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "fr-a2-day23-s10",
+   "fr": "Je range ma chambre le samedi.",
+   "ar": "برتب أوضتي يوم السبت",
+   "bytes": 17088
+  }
+ ]
+}
