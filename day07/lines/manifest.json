@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 7,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day07-line001.mp3",
+   "sentence_id": "fr-a2-day07-s01",
+   "fr": "Tu vas au cinéma ? Oui, j'y vais.",
+   "ar": "رايح السينما؟ أيوه، رايح هناك",
+   "bytes": 21504
+  },
+  {
+   "line": 2,
+   "file": "day07-line002.mp3",
+   "sentence_id": "fr-a2-day07-s02",
+   "fr": "Il habite à Lille ? Oui, il y habite.",
+   "ar": "ساكن في ليل؟ أيوه، ساكن هناك",
+   "bytes": 25728
+  },
+  {
+   "line": 3,
+   "file": "day07-line003.mp3",
+   "sentence_id": "fr-a2-day07-s03",
+   "fr": "Tu veux du café ? Oui, j'en veux.",
+   "ar": "عايز قهوة؟ أيوه، عايز منها",
+   "bytes": 20928
+  },
+  {
+   "line": 4,
+   "file": "day07-line004.mp3",
+   "sentence_id": "fr-a2-day07-s04",
+   "fr": "Il y a du pain ? Non, il n'y en a pas.",
+   "ar": "في عيش؟ لأ، مفيش",
+   "bytes": 22848
+  },
+  {
+   "line": 5,
+   "file": "day07-line005.mp3",
+   "sentence_id": "fr-a2-day07-s05",
+   "fr": "J'ai deux frères. Et toi, tu en as ?",
+   "ar": "عندي أخوين. وإنت، عندك؟",
+   "bytes": 22848
+  },
+  {
+   "line": 6,
+   "file": "day07-line006.mp3",
+   "sentence_id": "fr-a2-day07-s06",
+   "fr": "Elle en mange tous les jours.",
+   "ar": "بتاكل منه كل يوم",
+   "bytes": 14208
+  },
+  {
+   "line": 7,
+   "file": "day07-line007.mp3",
+   "sentence_id": "fr-a2-day07-s07",
+   "fr": "Nous y allons ensemble.",
+   "ar": "رايحين هناك مع بعض",
+   "bytes": 15744
+  },
+  {
+   "line": 8,
+   "file": "day07-line008.mp3",
+   "sentence_id": "fr-a2-day07-s08",
+   "fr": "Je n'y vais jamais seul.",
+   "ar": "عمري ما بروح هناك لوحدي",
+   "bytes": 12288
+  },
+  {
+   "line": 9,
+   "file": "day07-line009.mp3",
+   "sentence_id": "fr-a2-day07-s09",
+   "fr": "Vous en voulez combien ?",
+   "ar": "عايزين منه كام؟",
+   "bytes": 12672
+  },
+  {
+   "line": 10,
+   "file": "day07-line010.mp3",
+   "sentence_id": "fr-a2-day07-s10",
+   "fr": "J'en ai assez de ce bruit.",
+   "ar": "زهقت من الدوشة دي",
+   "bytes": 18624
+  }
+ ]
+}
