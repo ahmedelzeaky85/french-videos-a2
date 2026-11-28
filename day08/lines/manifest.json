@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "fr-a2-day08-s01",
+   "fr": "Je reste à la maison parce qu'il pleut.",
+   "ar": "قاعد في البيت لأن الدنيا بتمطر",
+   "bytes": 17664
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "fr-a2-day08-s02",
+   "fr": "Elle pleure parce qu'elle est triste.",
+   "ar": "بتعيط لأنها زعلانة",
+   "bytes": 16128
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "fr-a2-day08-s03",
+   "fr": "Pourquoi tu es en retard ?",
+   "ar": "ليه إنت متأخر؟",
+   "bytes": 13248
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "fr-a2-day08-s04",
+   "fr": "Je travaille pour gagner de l'argent.",
+   "ar": "بشتغل عشان أكسب فلوس",
+   "bytes": 19008
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "fr-a2-day08-s05",
+   "fr": "Il étudie le français pour voyager.",
+   "ar": "بيذاكر فرنساوي عشان يسافر",
+   "bytes": 20928
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "fr-a2-day08-s06",
+   "fr": "Nous partons tôt pour éviter le trafic.",
+   "ar": "هنمشي بدري عشان نتجنب الزحمة",
+   "bytes": 22272
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "fr-a2-day08-s07",
+   "fr": "Je prends un taxi parce que je suis pressé.",
+   "ar": "هاخد تاكسي لأني مستعجل",
+   "bytes": 22848
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "fr-a2-day08-s08",
+   "fr": "Il n'est pas venu parce qu'il est malade.",
+   "ar": "ماجاش لأنه عيان",
+   "bytes": 17664
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "fr-a2-day08-s09",
+   "fr": "C'est pour toi.",
+   "ar": "ده ليك",
+   "bytes": 8064
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "fr-a2-day08-s10",
+   "fr": "Merci pour ton aide.",
+   "ar": "شكراً على مساعدتك",
+   "bytes": 12288
+  }
+ ]
+}
