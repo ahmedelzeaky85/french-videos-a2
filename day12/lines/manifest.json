@@ -1,0 +1,240 @@
+{
+ "level": "a2",
+ "day": 12,
+ "count": 29,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "fr-a2-day12-s01",
+   "fr": "Omar, tu es prêt pour le voyage ?",
+   "ar": "عمر، جاهز للسفر؟",
+   "bytes": 19392
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "fr-a2-day12-s02",
+   "fr": "Presque. Je cherche encore mon billet.",
+   "ar": "تقريباً. لسه بدور على التذكرة",
+   "bytes": 24192
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "fr-a2-day12-s03",
+   "fr": "À quelle heure part le train ?",
+   "ar": "القطر بيمشي الساعة كام؟",
+   "bytes": 12672
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "fr-a2-day12-s04",
+   "fr": "Il part à huit heures. Il faut changer à Paris.",
+   "ar": "بيمشي الساعة تمانية. لازم نغير في باريس",
+   "bytes": 24384
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "fr-a2-day12-s05",
+   "fr": "Quel quai pour Lyon ?",
+   "ar": "أنهي رصيف لليون؟",
+   "bytes": 11904
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "fr-a2-day12-s06",
+   "fr": "Je ne sais pas. Je vais demander.",
+   "ar": "مش عارف. هسأل",
+   "bytes": 19968
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "fr-a2-day12-s07",
+   "fr": "Pardon, monsieur. Où est la sortie ?",
+   "ar": "لو سمحت يا أستاذ. فين المخرج؟",
+   "bytes": 18432
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "fr-a2-day12-s08",
+   "fr": "Le train a vingt minutes de retard.",
+   "ar": "القطر متأخر عشرين دقيقة",
+   "bytes": 19392
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "fr-a2-day12-s09",
+   "fr": "Ce n'est pas grave, on a le temps.",
+   "ar": "مش مشكلة، معانا وقت",
+   "bytes": 16704
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "fr-a2-day12-s10",
+   "fr": "Tu as faim ? Je vais prendre un café.",
+   "ar": "جعان؟ هاخد قهوة",
+   "bytes": 19008
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "fr-a2-day12-s11",
+   "fr": "Oui, je veux bien du café aussi.",
+   "ar": "أيوه، عايز قهوة كمان",
+   "bytes": 18432
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "fr-a2-day12-s12",
+   "fr": "Tu en veux combien ?",
+   "ar": "عايز منها كام؟",
+   "bytes": 10944
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "sentence_id": "fr-a2-day12-s13",
+   "fr": "Un seul, merci.",
+   "ar": "واحدة بس، شكراً",
+   "bytes": 15168
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "sentence_id": "fr-a2-day12-s14",
+   "fr": "Voilà, c'est pour toi.",
+   "ar": "اتفضل، ده ليك",
+   "bytes": 13824
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "sentence_id": "fr-a2-day12-s15",
+   "fr": "Merci pour ton aide.",
+   "ar": "شكراً على مساعدتك",
+   "bytes": 12288
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "sentence_id": "fr-a2-day12-s16",
+   "fr": "Quand tu seras à l'hôtel, téléphone-moi.",
+   "ar": "لما توصل الفندق كلمني",
+   "bytes": 18432
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "sentence_id": "fr-a2-day12-s17",
+   "fr": "D'accord. J'ai réservé une chambre au nom d'Omar.",
+   "ar": "ماشي. حجزت أوضة باسم عمر",
+   "bytes": 28992
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "sentence_id": "fr-a2-day12-s18",
+   "fr": "Elle est au troisième étage ?",
+   "ar": "في الدور التالت؟",
+   "bytes": 12864
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "sentence_id": "fr-a2-day12-s19",
+   "fr": "Oui, et le petit déjeuner est compris.",
+   "ar": "أيوه، والفطار مشمول",
+   "bytes": 20928
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "sentence_id": "fr-a2-day12-s20",
+   "fr": "Quel est le code du wifi ?",
+   "ar": "إيه كلمة سر الواي فاي؟",
+   "bytes": 15552
+  },
+  {
+   "line": 21,
+   "file": "day12-line021.mp3",
+   "sentence_id": "fr-a2-day12-s21",
+   "fr": "Je te l'enverrai par message.",
+   "ar": "هبعتهالك برسالة",
+   "bytes": 14592
+  },
+  {
+   "line": 22,
+   "file": "day12-line022.mp3",
+   "sentence_id": "fr-a2-day12-s22",
+   "fr": "Je ne veux pas oublier mon chargeur.",
+   "ar": "مش عايز أنسى الشاحن",
+   "bytes": 18048
+  },
+  {
+   "line": 23,
+   "file": "day12-line023.mp3",
+   "sentence_id": "fr-a2-day12-s23",
+   "fr": "Ne t'inquiète pas, je l'ai pris.",
+   "ar": "ماتقلقش، أنا خدته",
+   "bytes": 15552
+  },
+  {
+   "line": 24,
+   "file": "day12-line024.mp3",
+   "sentence_id": "fr-a2-day12-s24",
+   "fr": "À mon avis, on va bien s'amuser.",
+   "ar": "في رأيي هنتبسط",
+   "bytes": 19392
+  },
+  {
+   "line": 25,
+   "file": "day12-line025.mp3",
+   "sentence_id": "fr-a2-day12-s25",
+   "fr": "Moi aussi, je pense que c'est une bonne idée.",
+   "ar": "أنا كمان أعتقد إنها فكرة كويسة",
+   "bytes": 22272
+  },
+  {
+   "line": 26,
+   "file": "day12-line026.mp3",
+   "sentence_id": "fr-a2-day12-s26",
+   "fr": "Regarde, le train arrive !",
+   "ar": "بص، القطر جه!",
+   "bytes": 16704
+  },
+  {
+   "line": 27,
+   "file": "day12-line027.mp3",
+   "sentence_id": "fr-a2-day12-s27",
+   "fr": "Allons-y !",
+   "ar": "يلا بينا!",
+   "bytes": 8832
+  },
+  {
+   "line": 28,
+   "file": "day12-line028.mp3",
+   "sentence_id": "fr-a2-day12-s28",
+   "fr": "Bon voyage !",
+   "ar": "رحلة سعيدة!",
+   "bytes": 10752
+  },
+  {
+   "line": 29,
+   "file": "day12-line029.mp3",
+   "sentence_id": "fr-a2-day12-s29",
+   "fr": "Merci, à bientôt !",
+   "ar": "شكراً، أشوفك قريب!",
+   "bytes": 12864
+  }
+ ]
+}
