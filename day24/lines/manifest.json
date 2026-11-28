@@ -1,0 +1,240 @@
+{
+ "level": "a2",
+ "day": 24,
+ "count": 29,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "fr-a2-day24-s01",
+   "fr": "Omar, tu as un nouvel appartement ?",
+   "ar": "عمر، عندك شقة جديدة؟",
+   "bytes": 16704
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "fr-a2-day24-s02",
+   "fr": "Oui, j'ai déménagé le mois dernier.",
+   "ar": "أيوه، انتقلت الشهر اللي فات",
+   "bytes": 22272
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "fr-a2-day24-s03",
+   "fr": "Il est comment ?",
+   "ar": "عاملة إزاي؟",
+   "bytes": 9792
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "fr-a2-day24-s04",
+   "fr": "Il y a trois chambres et un salon.",
+   "ar": "في تلات أوض وصالة",
+   "bytes": 18048
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "fr-a2-day24-s05",
+   "fr": "Et la cuisine ?",
+   "ar": "والمطبخ؟",
+   "bytes": 11328
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "fr-a2-day24-s06",
+   "fr": "Elle est petite mais pratique.",
+   "ar": "صغير بس عملي",
+   "bytes": 17664
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "fr-a2-day24-s07",
+   "fr": "Tu habites à quel étage ?",
+   "ar": "ساكن في أنهي دور؟",
+   "bytes": 12864
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "fr-a2-day24-s08",
+   "fr": "Au quatrième étage.",
+   "ar": "في الدور الرابع",
+   "bytes": 13248
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "fr-a2-day24-s09",
+   "fr": "Il y a un ascenseur ?",
+   "ar": "في أسانسير؟",
+   "bytes": 13248
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "fr-a2-day24-s10",
+   "fr": "Oui, mais il ne marche pas aujourd'hui.",
+   "ar": "أيوه، بس مش شغال النهارده",
+   "bytes": 18624
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "fr-a2-day24-s11",
+   "fr": "Le loyer est cher ?",
+   "ar": "الإيجار غالي؟",
+   "bytes": 12864
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "fr-a2-day24-s12",
+   "fr": "Il est de cinq cents euros.",
+   "ar": "خمسميت يورو",
+   "bytes": 16704
+  },
+  {
+   "line": 13,
+   "file": "day24-line013.mp3",
+   "sentence_id": "fr-a2-day24-s13",
+   "fr": "C'est plus cher que ton ancien appartement ?",
+   "ar": "أغلى من شقتك القديمة؟",
+   "bytes": 19584
+  },
+  {
+   "line": 14,
+   "file": "day24-line014.mp3",
+   "sentence_id": "fr-a2-day24-s14",
+   "fr": "Oui, mais il est plus grand.",
+   "ar": "أيوه، بس أكبر",
+   "bytes": 19392
+  },
+  {
+   "line": 15,
+   "file": "day24-line015.mp3",
+   "sentence_id": "fr-a2-day24-s15",
+   "fr": "Et les voisins, ils sont sympas ?",
+   "ar": "والجيران لطاف؟",
+   "bytes": 18624
+  },
+  {
+   "line": 16,
+   "file": "day24-line016.mp3",
+   "sentence_id": "fr-a2-day24-s16",
+   "fr": "Mon voisin fait trop de bruit.",
+   "ar": "جاري بيعمل دوشة كتير",
+   "bytes": 14784
+  },
+  {
+   "line": 17,
+   "file": "day24-line017.mp3",
+   "sentence_id": "fr-a2-day24-s17",
+   "fr": "Quand j'étais petite, j'avais un voisin comme ça.",
+   "ar": "وأنا صغيرة كان عندي جار زي كده",
+   "bytes": 20928
+  },
+  {
+   "line": 18,
+   "file": "day24-line018.mp3",
+   "sentence_id": "fr-a2-day24-s18",
+   "fr": "Qu'est-ce que tu as fait ?",
+   "ar": "عملتي إيه؟",
+   "bytes": 11328
+  },
+  {
+   "line": 19,
+   "file": "day24-line019.mp3",
+   "sentence_id": "fr-a2-day24-s19",
+   "fr": "Je lui ai parlé et il a arrêté.",
+   "ar": "كلمته وبطل",
+   "bytes": 20928
+  },
+  {
+   "line": 20,
+   "file": "day24-line020.mp3",
+   "sentence_id": "fr-a2-day24-s20",
+   "fr": "Tu as raison, je vais lui parler.",
+   "ar": "معاكي حق، هكلمه",
+   "bytes": 18624
+  },
+  {
+   "line": 21,
+   "file": "day24-line021.mp3",
+   "sentence_id": "fr-a2-day24-s21",
+   "fr": "Le chauffage marche bien ?",
+   "ar": "التدفئة شغالة كويس؟",
+   "bytes": 13824
+  },
+  {
+   "line": 22,
+   "file": "day24-line022.mp3",
+   "sentence_id": "fr-a2-day24-s22",
+   "fr": "Non, il ne marche pas. J'ai appelé le propriétaire.",
+   "ar": "لأ، بايظة. كلمت المالك",
+   "bytes": 31488
+  },
+  {
+   "line": 23,
+   "file": "day24-line023.mp3",
+   "sentence_id": "fr-a2-day24-s23",
+   "fr": "Il va venir quand ?",
+   "ar": "هييجي إمتى؟",
+   "bytes": 12288
+  },
+  {
+   "line": 24,
+   "file": "day24-line024.mp3",
+   "sentence_id": "fr-a2-day24-s24",
+   "fr": "Il viendra demain matin.",
+   "ar": "هييجي بكره الصبح",
+   "bytes": 14208
+  },
+  {
+   "line": 25,
+   "file": "day24-line025.mp3",
+   "sentence_id": "fr-a2-day24-s25",
+   "fr": "Si tu veux, je t'aiderai à ranger.",
+   "ar": "لو عايز هساعدك ترتب",
+   "bytes": 18048
+  },
+  {
+   "line": 26,
+   "file": "day24-line026.mp3",
+   "sentence_id": "fr-a2-day24-s26",
+   "fr": "Avec plaisir ! Tu viens samedi ?",
+   "ar": "بكل سرور! هتيجي السبت؟",
+   "bytes": 19584
+  },
+  {
+   "line": 27,
+   "file": "day24-line027.mp3",
+   "sentence_id": "fr-a2-day24-s27",
+   "fr": "Oui, j'y serai à dix heures.",
+   "ar": "أيوه، هبقى هناك الساعة عشرة",
+   "bytes": 15744
+  },
+  {
+   "line": 28,
+   "file": "day24-line028.mp3",
+   "sentence_id": "fr-a2-day24-s28",
+   "fr": "Parfait. Merci pour ton aide.",
+   "ar": "تمام. شكراً على مساعدتك",
+   "bytes": 19968
+  },
+  {
+   "line": 29,
+   "file": "day24-line029.mp3",
+   "sentence_id": "fr-a2-day24-s29",
+   "fr": "À samedi !",
+   "ar": "أشوفك السبت!",
+   "bytes": 9408
+  }
+ ]
+}
