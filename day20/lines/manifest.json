@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 20,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day20-line001.mp3",
+   "sentence_id": "fr-a2-day20-s01",
+   "fr": "Je cherche une veste noire.",
+   "ar": "بدور على جاكيت أسود",
+   "bytes": 16704
+  },
+  {
+   "line": 2,
+   "file": "day20-line002.mp3",
+   "sentence_id": "fr-a2-day20-s02",
+   "fr": "Vous faites quelle taille ?",
+   "ar": "مقاسك كام؟",
+   "bytes": 10752
+  },
+  {
+   "line": 3,
+   "file": "day20-line003.mp3",
+   "sentence_id": "fr-a2-day20-s03",
+   "fr": "Je peux l'essayer ?",
+   "ar": "ممكن أجربه؟",
+   "bytes": 11712
+  },
+  {
+   "line": 4,
+   "file": "day20-line004.mp3",
+   "sentence_id": "fr-a2-day20-s04",
+   "fr": "C'est trop grand pour moi.",
+   "ar": "كبير عليا أوي",
+   "bytes": 12672
+  },
+  {
+   "line": 5,
+   "file": "day20-line005.mp3",
+   "sentence_id": "fr-a2-day20-s05",
+   "fr": "Vous avez la même en bleu ?",
+   "ar": "عندكم نفسه بالأزرق؟",
+   "bytes": 14208
+  },
+  {
+   "line": 6,
+   "file": "day20-line006.mp3",
+   "sentence_id": "fr-a2-day20-s06",
+   "fr": "C'est combien, celui-là ?",
+   "ar": "ده بكام؟",
+   "bytes": 13632
+  },
+  {
+   "line": 7,
+   "file": "day20-line007.mp3",
+   "sentence_id": "fr-a2-day20-s07",
+   "fr": "Il y a une réduction aujourd'hui.",
+   "ar": "في تخفيض النهارده",
+   "bytes": 14208
+  },
+  {
+   "line": 8,
+   "file": "day20-line008.mp3",
+   "sentence_id": "fr-a2-day20-s08",
+   "fr": "Je le prends.",
+   "ar": "هاخده",
+   "bytes": 9408
+  },
+  {
+   "line": 9,
+   "file": "day20-line009.mp3",
+   "sentence_id": "fr-a2-day20-s09",
+   "fr": "Je voudrais un kilo de tomates.",
+   "ar": "عايز كيلو طماطم",
+   "bytes": 18624
+  },
+  {
+   "line": 10,
+   "file": "day20-line010.mp3",
+   "sentence_id": "fr-a2-day20-s10",
+   "fr": "Vous payez en espèces ?",
+   "ar": "هتدفع كاش؟",
+   "bytes": 12864
+  }
+ ]
+}
