@@ -1,0 +1,248 @@
+{
+ "level": "a2",
+ "day": 18,
+ "count": 30,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "fr-a2-day18-s01",
+   "fr": "Bonjour monsieur, je voudrais voir un médecin.",
+   "ar": "صباح الخير يا أستاذ، عايزة أشوف دكتور",
+   "bytes": 21504
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "fr-a2-day18-s02",
+   "fr": "Bonjour madame. Vous avez un rendez-vous ?",
+   "ar": "صباح الخير يا فندم. عندك ميعاد؟",
+   "bytes": 21312
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "fr-a2-day18-s03",
+   "fr": "Oui, à dix heures.",
+   "ar": "أيوه، الساعة عشرة",
+   "bytes": 15552
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "fr-a2-day18-s04",
+   "fr": "Asseyez-vous, le docteur arrive.",
+   "ar": "اتفضلي اقعدي، الدكتور جاي",
+   "bytes": 18432
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "fr-a2-day18-s05",
+   "fr": "Bonjour, qu'est-ce qui ne va pas ?",
+   "ar": "صباح الخير، إيه اللي مش مظبوط؟",
+   "bytes": 18624
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "fr-a2-day18-s06",
+   "fr": "J'ai mal à la tête depuis hier.",
+   "ar": "عندي صداع من امبارح",
+   "bytes": 16704
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "fr-a2-day18-s07",
+   "fr": "Vous avez de la fièvre ?",
+   "ar": "عندك حرارة؟",
+   "bytes": 13824
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "fr-a2-day18-s08",
+   "fr": "Oui, un peu. Et je tousse beaucoup la nuit.",
+   "ar": "أيوه، شوية. وبكح كتير بالليل",
+   "bytes": 28608
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "fr-a2-day18-s09",
+   "fr": "Où avez-vous mal exactement ?",
+   "ar": "فين بيوجعك بالظبط؟",
+   "bytes": 17472
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "fr-a2-day18-s10",
+   "fr": "J'ai mal au ventre aussi.",
+   "ar": "بطني بتوجعني كمان",
+   "bytes": 16128
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "fr-a2-day18-s11",
+   "fr": "Vous avez mangé quoi hier soir ?",
+   "ar": "أكلتي إيه امبارح بالليل؟",
+   "bytes": 15552
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "fr-a2-day18-s12",
+   "fr": "J'ai mangé au restaurant avec des amis.",
+   "ar": "أكلت في مطعم مع أصحابي",
+   "bytes": 19968
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "fr-a2-day18-s13",
+   "fr": "Je vois. Ce n'est pas grave.",
+   "ar": "فاهم. مش حاجة خطيرة",
+   "bytes": 16704
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "fr-a2-day18-s14",
+   "fr": "Je vais vous donner une ordonnance.",
+   "ar": "هكتبلك روشتة",
+   "bytes": 15744
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "fr-a2-day18-s15",
+   "fr": "Prenez ce médicament deux fois par jour.",
+   "ar": "خدي الدوا ده مرتين في اليوم",
+   "bytes": 22464
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "fr-a2-day18-s16",
+   "fr": "Combien de temps ?",
+   "ar": "لمدة قد إيه؟",
+   "bytes": 11328
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "fr-a2-day18-s17",
+   "fr": "Pendant cinq jours.",
+   "ar": "لمدة خمس أيام",
+   "bytes": 12672
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "fr-a2-day18-s18",
+   "fr": "Je peux travailler demain ?",
+   "ar": "أقدر أشتغل بكره؟",
+   "bytes": 12864
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "fr-a2-day18-s19",
+   "fr": "Non, il faut vous reposer.",
+   "ar": "لأ، لازم ترتاحي",
+   "bytes": 17088
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "fr-a2-day18-s20",
+   "fr": "Je dois boire beaucoup d'eau ?",
+   "ar": "لازم أشرب مية كتير؟",
+   "bytes": 15168
+  },
+  {
+   "line": 21,
+   "file": "day18-line021.mp3",
+   "sentence_id": "fr-a2-day18-s21",
+   "fr": "Oui, beaucoup d'eau et du thé chaud.",
+   "ar": "أيوه، مية كتير وشاي سخن",
+   "bytes": 21504
+  },
+  {
+   "line": 22,
+   "file": "day18-line022.mp3",
+   "sentence_id": "fr-a2-day18-s22",
+   "fr": "Et si j'ai encore de la fièvre ?",
+   "ar": "ولو لسه عندي حرارة؟",
+   "bytes": 15744
+  },
+  {
+   "line": 23,
+   "file": "day18-line023.mp3",
+   "sentence_id": "fr-a2-day18-s23",
+   "fr": "Si vous avez encore de la fièvre, revenez me voir.",
+   "ar": "لو لسه عندك حرارة ارجعي شوفيني",
+   "bytes": 25344
+  },
+  {
+   "line": 24,
+   "file": "day18-line024.mp3",
+   "sentence_id": "fr-a2-day18-s24",
+   "fr": "D'accord. C'est combien ?",
+   "ar": "ماشي. بكام؟",
+   "bytes": 16704
+  },
+  {
+   "line": 25,
+   "file": "day18-line025.mp3",
+   "sentence_id": "fr-a2-day18-s25",
+   "fr": "Vous payez à l'accueil.",
+   "ar": "هتدفعي عند الاستقبال",
+   "bytes": 13824
+  },
+  {
+   "line": 26,
+   "file": "day18-line026.mp3",
+   "sentence_id": "fr-a2-day18-s26",
+   "fr": "Je peux payer par carte ?",
+   "ar": "أقدر أدفع بالكارت؟",
+   "bytes": 13824
+  },
+  {
+   "line": 27,
+   "file": "day18-line027.mp3",
+   "sentence_id": "fr-a2-day18-s27",
+   "fr": "Oui, bien sûr.",
+   "ar": "أيوه، طبعاً",
+   "bytes": 11712
+  },
+  {
+   "line": 28,
+   "file": "day18-line028.mp3",
+   "sentence_id": "fr-a2-day18-s28",
+   "fr": "Merci beaucoup, docteur.",
+   "ar": "شكراً جداً يا دكتور",
+   "bytes": 14208
+  },
+  {
+   "line": 29,
+   "file": "day18-line029.mp3",
+   "sentence_id": "fr-a2-day18-s29",
+   "fr": "De rien. Vous allez vite guérir.",
+   "ar": "العفو. هتخفي بسرعة",
+   "bytes": 19968
+  },
+  {
+   "line": 30,
+   "file": "day18-line030.mp3",
+   "sentence_id": "fr-a2-day18-s30",
+   "fr": "Au revoir !",
+   "ar": "مع السلامة!",
+   "bytes": 8832
+  }
+ ]
+}
