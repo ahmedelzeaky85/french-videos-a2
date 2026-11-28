@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "fr-a2-day09-s01",
+   "fr": "Quand j'étais petit, j'habitais au Caire.",
+   "ar": "وأنا صغير كنت ساكن في القاهرة",
+   "bytes": 20544
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "fr-a2-day09-s02",
+   "fr": "Il faisait beau ce jour-là.",
+   "ar": "الجو كان حلو اليوم ده",
+   "bytes": 16128
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "fr-a2-day09-s03",
+   "fr": "Nous jouions dans la rue.",
+   "ar": "كنا بنلعب في الشارع",
+   "bytes": 15744
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "fr-a2-day09-s04",
+   "fr": "Elle lisait un livre.",
+   "ar": "كانت بتقرا كتاب",
+   "bytes": 13632
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "fr-a2-day09-s05",
+   "fr": "Tu avais quel âge ?",
+   "ar": "كان عندك كام سنة؟",
+   "bytes": 11328
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "fr-a2-day09-s06",
+   "fr": "Mon grand-père racontait des histoires.",
+   "ar": "جدي كان بيحكي حكايات",
+   "bytes": 23232
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "fr-a2-day09-s07",
+   "fr": "Ils ne regardaient pas la télé.",
+   "ar": "ماكانوش بيتفرجوا على التلفزيون",
+   "bytes": 18048
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "fr-a2-day09-s08",
+   "fr": "Je prenais le bus tous les matins.",
+   "ar": "كنت باخد الأتوبيس كل صبح",
+   "bytes": 19584
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "fr-a2-day09-s09",
+   "fr": "C'était une belle journée.",
+   "ar": "كان يوم جميل",
+   "bytes": 15168
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "fr-a2-day09-s10",
+   "fr": "On mangeait toujours ensemble.",
+   "ar": "كنا بناكل دايماً مع بعض",
+   "bytes": 16704
+  }
+ ]
+}
