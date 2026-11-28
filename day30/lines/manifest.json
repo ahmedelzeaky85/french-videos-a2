@@ -1,0 +1,232 @@
+{
+ "level": "a2",
+ "day": 30,
+ "count": 28,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "fr-a2-day30-s01",
+   "fr": "Omar, c'est le dernier jour du niveau. Tu es content ?",
+   "ar": "عمر، ده آخر يوم في المستوى. مبسوط؟",
+   "bytes": 28224
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "fr-a2-day30-s02",
+   "fr": "Oui, j'ai beaucoup appris.",
+   "ar": "أيوه، اتعلمت كتير",
+   "bytes": 15744
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "fr-a2-day30-s03",
+   "fr": "Moi aussi. Je parle mieux qu'avant.",
+   "ar": "وأنا كمان. بتكلم أحسن من الأول",
+   "bytes": 18624
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "fr-a2-day30-s04",
+   "fr": "Tu te souviens de notre premier jour ?",
+   "ar": "فاكرة أول يوم لينا؟",
+   "bytes": 18048
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "fr-a2-day30-s05",
+   "fr": "Oui, j'étais un peu timide.",
+   "ar": "أيوه، كنت خجولة شوية",
+   "bytes": 15744
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "fr-a2-day30-s06",
+   "fr": "Moi aussi. Je ne comprenais pas bien.",
+   "ar": "وأنا كمان. ماكنتش فاهم كويس",
+   "bytes": 23424
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "fr-a2-day30-s07",
+   "fr": "Maintenant, on peut parler du passé et du futur.",
+   "ar": "دلوقتي نقدر نتكلم عن الماضي والمستقبل",
+   "bytes": 28032
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "fr-a2-day30-s08",
+   "fr": "Hier, j'ai lu un livre en français.",
+   "ar": "امبارح قريت كتاب بالفرنسي",
+   "bytes": 19584
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "fr-a2-day30-s09",
+   "fr": "Tu as compris tout le livre ?",
+   "ar": "فهمت الكتاب كله؟",
+   "bytes": 12864
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "fr-a2-day30-s10",
+   "fr": "Presque tout. Je pense que c'est une bonne idée de lire.",
+   "ar": "تقريباً كله. أعتقد إن القراءة فكرة كويسة",
+   "bytes": 26304
+  },
+  {
+   "line": 11,
+   "file": "day30-line011.mp3",
+   "sentence_id": "fr-a2-day30-s11",
+   "fr": "À mon avis, tu as bien travaillé.",
+   "ar": "في رأيي اشتغلت كويس",
+   "bytes": 17664
+  },
+  {
+   "line": 12,
+   "file": "day30-line012.mp3",
+   "sentence_id": "fr-a2-day30-s12",
+   "fr": "Toi aussi, bravo !",
+   "ar": "وإنتي كمان، برافو!",
+   "bytes": 15744
+  },
+  {
+   "line": 13,
+   "file": "day30-line013.mp3",
+   "sentence_id": "fr-a2-day30-s13",
+   "fr": "Qu'est-ce que tu vas faire cet été ?",
+   "ar": "هتعمل إيه الصيف ده؟",
+   "bytes": 14592
+  },
+  {
+   "line": 14,
+   "file": "day30-line014.mp3",
+   "sentence_id": "fr-a2-day30-s14",
+   "fr": "Je vais voyager en France.",
+   "ar": "هسافر فرنسا",
+   "bytes": 16704
+  },
+  {
+   "line": 15,
+   "file": "day30-line015.mp3",
+   "sentence_id": "fr-a2-day30-s15",
+   "fr": "Tu iras à Paris ?",
+   "ar": "هتروح باريس؟",
+   "bytes": 10368
+  },
+  {
+   "line": 16,
+   "file": "day30-line016.mp3",
+   "sentence_id": "fr-a2-day30-s16",
+   "fr": "Oui, et je visiterai Lyon aussi.",
+   "ar": "أيوه، وهزور ليون كمان",
+   "bytes": 22272
+  },
+  {
+   "line": 17,
+   "file": "day30-line017.mp3",
+   "sentence_id": "fr-a2-day30-s17",
+   "fr": "Si j'avais le temps, je viendrais avec toi.",
+   "ar": "لو كان معايا وقت كنت جيت معاك",
+   "bytes": 18432
+  },
+  {
+   "line": 18,
+   "file": "day30-line018.mp3",
+   "sentence_id": "fr-a2-day30-s18",
+   "fr": "Tu peux venir en septembre.",
+   "ar": "ممكن تيجي في سبتمبر",
+   "bytes": 14208
+  },
+  {
+   "line": 19,
+   "file": "day30-line019.mp3",
+   "sentence_id": "fr-a2-day30-s19",
+   "fr": "On verra bien.",
+   "ar": "هنشوف",
+   "bytes": 9792
+  },
+  {
+   "line": 20,
+   "file": "day30-line020.mp3",
+   "sentence_id": "fr-a2-day30-s20",
+   "fr": "Je te téléphonerai de là-bas.",
+   "ar": "هكلمك من هناك",
+   "bytes": 18624
+  },
+  {
+   "line": 21,
+   "file": "day30-line021.mp3",
+   "sentence_id": "fr-a2-day30-s21",
+   "fr": "Envoie-moi des photos !",
+   "ar": "ابعتلي صور!",
+   "bytes": 12288
+  },
+  {
+   "line": 22,
+   "file": "day30-line022.mp3",
+   "sentence_id": "fr-a2-day30-s22",
+   "fr": "Bien sûr. Tu en veux beaucoup ?",
+   "ar": "طبعاً. عايزة كتير؟",
+   "bytes": 19584
+  },
+  {
+   "line": 23,
+   "file": "day30-line023.mp3",
+   "sentence_id": "fr-a2-day30-s23",
+   "fr": "Oui, j'en veux plein.",
+   "ar": "أيوه، عايزة كتير أوي",
+   "bytes": 13632
+  },
+  {
+   "line": 24,
+   "file": "day30-line024.mp3",
+   "sentence_id": "fr-a2-day30-s24",
+   "fr": "Le niveau suivant sera plus difficile.",
+   "ar": "المستوى الجاي هيبقى أصعب",
+   "bytes": 20928
+  },
+  {
+   "line": 25,
+   "file": "day30-line025.mp3",
+   "sentence_id": "fr-a2-day30-s25",
+   "fr": "Ne t'inquiète pas, on s'entraînera ensemble.",
+   "ar": "ماتقلقش، هنتدرب مع بعض",
+   "bytes": 20544
+  },
+  {
+   "line": 26,
+   "file": "day30-line026.mp3",
+   "sentence_id": "fr-a2-day30-s26",
+   "fr": "Prends ton temps et répète chaque jour.",
+   "ar": "خد وقتك وكرر كل يوم",
+   "bytes": 27264
+  },
+  {
+   "line": 27,
+   "file": "day30-line027.mp3",
+   "sentence_id": "fr-a2-day30-s27",
+   "fr": "Tu as raison. Allons-y !",
+   "ar": "معاك حق. يلا بينا!",
+   "bytes": 15552
+  },
+  {
+   "line": 28,
+   "file": "day30-line028.mp3",
+   "sentence_id": "fr-a2-day30-s28",
+   "fr": "À bientôt, et bon courage !",
+   "ar": "أشوفك قريب، وبالتوفيق!",
+   "bytes": 17472
+  }
+ ]
+}
