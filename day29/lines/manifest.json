@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "fr-a2-day29-s01",
+   "fr": "Hier, nous sommes allés au marché.",
+   "ar": "امبارح رحنا السوق",
+   "bytes": 19968
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "fr-a2-day29-s02",
+   "fr": "Quand j'étais jeune, je jouais au foot.",
+   "ar": "وأنا صغير كنت بلعب كورة",
+   "bytes": 17664
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "fr-a2-day29-s03",
+   "fr": "Demain, je vais voir le médecin.",
+   "ar": "بكره هروح للدكتور",
+   "bytes": 16128
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "fr-a2-day29-s04",
+   "fr": "Si tu veux, je t'aiderai.",
+   "ar": "لو عايز هساعدك",
+   "bytes": 15552
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "fr-a2-day29-s05",
+   "fr": "Je l'ai vu, mais il ne m'a pas vu.",
+   "ar": "شفته، بس هو ماشافنيش",
+   "bytes": 18432
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "fr-a2-day29-s06",
+   "fr": "Elle est plus grande que son frère.",
+   "ar": "هي أطول من أخوها",
+   "bytes": 15552
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "fr-a2-day29-s07",
+   "fr": "Il y en a beaucoup dans le frigo.",
+   "ar": "في منه كتير في التلاجة",
+   "bytes": 15552
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "fr-a2-day29-s08",
+   "fr": "Je pense que c'est une bonne idée.",
+   "ar": "أعتقد إنها فكرة كويسة",
+   "bytes": 16704
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "fr-a2-day29-s09",
+   "fr": "Je me suis levé tôt parce que j'avais un examen.",
+   "ar": "صحيت بدري لأن كان عندي امتحان",
+   "bytes": 25344
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "fr-a2-day29-s10",
+   "fr": "Tu as bien travaillé, bravo !",
+   "ar": "اشتغلت كويس، برافو!",
+   "bytes": 16704
+  }
+ ]
+}
