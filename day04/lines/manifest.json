@@ -1,0 +1,88 @@
+{
+ "level": "a2",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "fr-a2-day04-s01",
+   "fr": "Je me réveille à sept heures.",
+   "ar": "بصحى الساعة سبعة",
+   "bytes": 16128
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "fr-a2-day04-s02",
+   "fr": "Tu te lèves tôt ?",
+   "ar": "بتقوم بدري؟",
+   "bytes": 8448
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "fr-a2-day04-s03",
+   "fr": "Elle se douche le matin.",
+   "ar": "بتاخد دش الصبح",
+   "bytes": 15552
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "fr-a2-day04-s04",
+   "fr": "Nous nous habillons vite.",
+   "ar": "بنلبس بسرعة",
+   "bytes": 15168
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "fr-a2-day04-s05",
+   "fr": "Ils se couchent tard.",
+   "ar": "بينامو متأخر",
+   "bytes": 14784
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "fr-a2-day04-s06",
+   "fr": "Je me suis trompé.",
+   "ar": "غلطت",
+   "bytes": 13632
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "fr-a2-day04-s07",
+   "fr": "Il s'est blessé au pied.",
+   "ar": "اتجرح في رجله",
+   "bytes": 14208
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "fr-a2-day04-s08",
+   "fr": "Vous vous êtes bien amusés ?",
+   "ar": "اتبسطتوا؟",
+   "bytes": 13632
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "fr-a2-day04-s09",
+   "fr": "Dépêche-toi, on est en retard !",
+   "ar": "استعجل، إحنا متأخرين!",
+   "bytes": 16704
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "fr-a2-day04-s10",
+   "fr": "Je ne me souviens pas de son nom.",
+   "ar": "مش فاكر اسمه",
+   "bytes": 15552
+  }
+ ]
+}
